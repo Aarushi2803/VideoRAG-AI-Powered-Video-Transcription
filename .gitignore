@@ -1,3 +1,15 @@
 .env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
 .venv/
+
+# Audio Files
 downloades/
+
+
